@@ -1,0 +1,68 @@
+# ==============================================================================
+# .gitignore - Bioinformatics-Level2-Portfolio
+# Keeps the repository focused on CODE (scripts, docs, templates) rather
+# than large raw data, intermediate files, or machine-specific outputs.
+# ==============================================================================
+
+# --- Raw & intermediate sequencing / genomics data ---
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.fasta
+*.fa
+*.fna
+*.fna.gz
+*.sam
+*.bam
+*.bai
+*.vcf
+*.vcf.gz
+*.vcf.gz.tbi
+*.sra
+*.gff
+*.gff3
+*.gbk
+
+# --- Common analysis output / working directories ---
+data/
+raw_data/
+results/
+output_folder/
+*_output/
+*_results/
+spades_output/
+quast_output/
+annotation_output/
+panaroo_results/
+phylogeny_output/
+
+# --- Large reference databases ---
+*_db/
+eggnog_db/
+dbcan_db/
+
+# --- R ---
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# --- Python ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- Conda / environments ---
+*.egg-info/
+.conda/
+
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# --- Logs ---
+*.log
