@@ -12,7 +12,7 @@ hands-on script or workflow exists.
 | 3 | Reference-Based Mapping & Variant Calling | 07-08 | [`03_read_mapping_and_variant_calling`](../03_read_mapping_and_variant_calling) |
 | 4 | Bacterial Genome Assembly & Annotation | 09-11 | [`04_genome_assembly_and_annotation`](../04_genome_assembly_and_annotation), [`05_comparative_genomics_and_typing`](../05_comparative_genomics_and_typing), [`06_pangenome_and_phylogenomics`](../06_pangenome_and_phylogenomics) |
 | 5 | Animal Genome Assembly & Annotation | 12-13 | *(eukaryotic assembly - covered in class, practicals in progress)* |
-| 6 | Metagenomics Part 1: Amplicon (16S rRNA) | 14-16 | *(QIIME2 workflow - covered in class, practicals in progress)* |
+| 6 | Metagenomics Part 1: Amplicon (16S rRNA) | 14-16 | [`09_metagenomics_amplicon_16s`](../09_metagenomics_amplicon_16s) |
 | 7 | Metagenomics Part 2: Shotgun (Assembly & Binning) | 17-20 | *(covered in class, practicals in progress)* |
 | 8 | Taxonomic Assignments & Functional Metagenomics | 21-22 | [`07_functional_annotation_and_metabolic_analysis`](../07_functional_annotation_and_metabolic_analysis) |
 | 9 | Applied Microbiome Analysis (Human, Animal & Environment) | 23-24 | [`08_amr_and_virulence_visualization`](../08_amr_and_virulence_visualization) |

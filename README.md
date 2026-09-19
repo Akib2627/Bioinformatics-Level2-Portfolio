@@ -17,7 +17,9 @@ internship covering the full workflow of whole-genome sequencing (WGS)
 analysis: from raw reads to a publication-style figure. It spans quality
 control, reference mapping and variant calling, bacterial genome assembly
 and annotation, comparative genomics (AMR, plasmids, virulence, typing),
-pan-genome and phylogenomic analysis, and functional/metabolic annotation.
+pan-genome and phylogenomic analysis, functional/metabolic annotation, and
+16S rRNA amplicon metagenomics (QIIME2/DADA2 through diversity and
+differential abundance testing).
 
 Every script is organised by analysis stage, documented with a header
 explaining its purpose and place in the pipeline, and cross-referenced with
@@ -37,6 +39,7 @@ paths are clearly marked so they can be re-pointed at new datasets.
 | [`06_pangenome_and_phylogenomics`](06_pangenome_and_phylogenomics) | Panaroo pan-genome, IQ-TREE phylogeny, iTOL templates |
 | [`07_functional_annotation_and_metabolic_analysis`](07_functional_annotation_and_metabolic_analysis) | eggNOG-mapper, dbCAN, COG/GO/KEGG/CAZyme visualization |
 | [`08_amr_and_virulence_visualization`](08_amr_and_virulence_visualization) | Alluvial and heatmap figures for AMR/virulence results |
+| [`09_metagenomics_amplicon_16s`](09_metagenomics_amplicon_16s) | QIIME2/DADA2 amplicon workflow, phyloseq taxonomy, diversity & differential abundance |
 | [`docs`](docs) | Full course syllabus, mapped to each folder above |
 
 ## End-to-end workflow
@@ -66,6 +69,11 @@ Quality-checked, trimmed reads
                     ▼
         08_amr_and_virulence_visualization
         (final publication-style figures)
+
+Raw reads (16S rRNA amplicon)
+        │  09_metagenomics_amplicon_16s
+        ▼
+QIIME2/DADA2 ASVs → phyloseq taxonomy & diversity → ANCOM-BC2 differential abundance
 ```
 
 ## Tools & technologies
@@ -80,7 +88,8 @@ Quality-checked, trimmed reads
 | Comparative Genomics | FastANI, MLST (PubMLST), abricate, RGI, MOB-suite, seqkit |
 | Pan-genome & Phylogenetics | Panaroo, MAFFT, IQ-TREE 2, iTOL |
 | Functional Annotation | eggNOG-mapper, dbCAN3 |
-| Visualization | R (tidyverse, ggplot2, ComplexHeatmap, ggalluvial, circlize, ggtree, ggforce) |
+| Amplicon Metagenomics | QIIME 2, cutadapt, DADA2, SILVA 138.2, phyloseq, DECIPHER, vegan, ANCOM-BC2 |
+| Visualization | R (tidyverse, ggplot2, ComplexHeatmap, ggalluvial, circlize, ggtree, ggforce, patchwork) |
 
 ## About the internship
 
